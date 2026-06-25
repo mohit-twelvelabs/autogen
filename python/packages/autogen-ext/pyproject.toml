@@ -42,6 +42,7 @@ llama-cpp = [
 ]
 
 graphrag = ["graphrag>=2.3.0"]
+twelvelabs = ["twelvelabs>=1.2.8"]
 chromadb = ["chromadb>=1.0.0"]
 mem0 = ["mem0ai>=0.1.98"]
 mem0-local = [
